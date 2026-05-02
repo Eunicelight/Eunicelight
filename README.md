@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/eunice-okokifoyi-a95b74240/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:eunicelight03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=Eunicelight&style=for-the-badge&color=blueviolet" alt="profile views"/>
 </p>
 
@@ -96,8 +96,8 @@ fun_fact: I'm a woman breaking into tech — and I'm just getting started 💪�
 
 I'm always happy to connect with other people in tech, especially fellow women in cloud and DevOps!
 
-- 💼 LinkedIn: [Add your LinkedIn URL]
-- 📧 Email: [Add your email]
+- 💼 LinkedIn: https://www.linkedin.com/in/eunice-okokifoyi-a95b74240/
+- 📧 Email: eunicelight03@gmail.com
 - 🐦 X/Twitter: [Add your handle if you have one]
 
 ---
